@@ -1,3 +1,3 @@
 # SYSU-Analytic-Geometry
 
-Classnotes & homework answers for Advanced Algebra Ⅰ of Dept. of Mathematic (Zhuhai)
+Classnotes & homework answers for Analytic Geometry of Dept. of Mathematic (Zhuhai)
